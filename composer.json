@@ -1,0 +1,21 @@
+{
+    "name": "donbarrigon/starter-kit-php",
+    "description": "Kit de inicio para proyectos de PHP",
+    "type": "project",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Don Barrigon",
+            "email": "soydonbarrigon@gmail.com"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {
+        "mongodb/mongodb": "^2.1"
+    }
+}
